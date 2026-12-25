@@ -9,14 +9,10 @@ I enjoy learning how systems work behind the scenes, designing backend services,
 ### Technical Interests
 
 - **Programming:** Python
-- **Backend Development:** FastAPI, REST APIs
-- **Databases:** SQLAlchemy, relational databases
-- **Authentication:** JWT, OAuth2
-- **Exploring:** AI-powered applications and intelligent assistants
+- **Exploring:** Data Analysis, Machine Learning, TensorFlow, and AI-powered applications
 
 ### What I'm Working On
 
-- Building backend applications with Python and FastAPI.
 - Improving my understanding of software architecture and database design.
 - Exploring AI integration in practical applications.
 
